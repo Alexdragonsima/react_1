@@ -1,9 +1,12 @@
 import './Article.css';
 
-function Article() {
+function Article(props) {
+    let { title, content } = props;
     return (
         <article>
-            <h2>общие принципы работы (x86 CPU FAQ 1.0)</h2>
+            <h1 style={{color:"darkblue",fontSize:"40px"}}>{title}</h1>
+            {content}
+            {/* < h2>общие принципы работы (x86 CPU FAQ 1.0)</h2>
 
             <p>
                 <em>Наверное</em>, наиболее точно причину появления данного материала можно сформулировать так: «даже не столько нужно, чтобы он был — сколько странно, что его до сих пор не было». И действительно: в комментариях к результатам тестов, мы постоянно оперируем такими понятиями как «ёмкость кэша», «скорость процессорной шины», «поддержка расширенных наборов инструкций», но единой статьи, в которой были бы собраны разъяснения всех этих терминов — на сайте нет.
@@ -13,9 +16,15 @@ function Article() {
 
             <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore quibusdam saepe debitis sed vel, et incidunt blanditiis ipsum quidem fugit odio doloremque quaerat quod, ratione adipisci molestias? Atque, nemo soluta.</p>
             
-            
+             */}
         </article>
     )
 }
+
+Article.defaultProps =
+{
+    title: "Заголовок статьи",
+    content: "Содержимое статьи"
+};
 
 export default Article;
