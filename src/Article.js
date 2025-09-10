@@ -1,6 +1,7 @@
+import './Article.css';
+
 function Article() {
-    return
-    (
+    return (
         <article>
             <h2>общие принципы работы (x86 CPU FAQ 1.0)</h2>
 
@@ -12,3 +13,5 @@ function Article() {
         </article>
     )
 }
+
+export default Article;
