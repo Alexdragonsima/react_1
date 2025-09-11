@@ -9,7 +9,7 @@ function App(props) {
   return (
     <div className="App">
       <Header />
-      <nav navigation={props.navigatoin}/>
+      <Nav navigation={props.navigation}/>
       <Article/>
       <Article title="общие принципы работы (x86 CPU FAQ 1.0)" content="Soderjimoe statyi"/> 
       <Footer />
